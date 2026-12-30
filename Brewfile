@@ -15,7 +15,7 @@ brew "fastfetch"
 brew "fd"
 brew "fzf"
 brew "git"
-brew "go"
+# brew "go"  # managed with mise
 brew "grc"
 brew "hugo"
 brew "jandedobbeleer/oh-my-posh/oh-my-posh"
@@ -26,9 +26,9 @@ brew "lua"
 brew "luajit"
 brew "mise"
 brew "mysql", restart_service: :change
-brew "neovim"
+# brew "neovim" # managed with mise
 brew "nginx"
-brew "nvm"
+# brew "nvm" # managed with mise
 brew "oh-my-posh"
 brew "openssl@3"
 brew "prettyping"
